@@ -1,5 +1,5 @@
 {
-  "name": "About MKPJ",
+  "name": "About-MKPJ",
   "short_name": "MKPJ",
   "icons": [
     {
@@ -16,6 +16,6 @@
     }
   ],
   "theme_color": "#ffffff",
-  "background_color": "#000000",
+  "background_color": "#ffffff",
   "display": "standalone"
 }
