@@ -12,6 +12,7 @@
     "format:check": "prettier --check"
   },
   "dependencies": {
+    "@thesvg/react": "^4.0.20",
     "framer-motion": "^12.42.2",
     "lucide-react": "^1.31.0",
     "react": "^19.2.6",

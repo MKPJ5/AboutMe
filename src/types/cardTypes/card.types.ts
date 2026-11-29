@@ -2,7 +2,7 @@ import { LucideIcon } from "lucide-react";
 
 interface CardType {
   title: string;
-  icon: LucideIcon | string;
+  icon: LucideIcon;
   description: string;
   delay: number;
 }
