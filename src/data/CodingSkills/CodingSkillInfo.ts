@@ -1,6 +1,12 @@
 import type { CardType } from "@/types/cardTypes/card.types";
-import { Jest, React, ReactRouter, Tanstack, TestingLibrary, Typescript, Zod } from "@thesvg/react";
 import { Database } from "lucide-react";
+import React from "@thesvg/react/react";
+import ReactRouter from "@thesvg/react/react-router";
+import Tanstack from "@thesvg/react/tanstack";
+import TestingLibrary from "@thesvg/react/testing-library";
+import Typescript from "@thesvg/react/typescript";
+import Zod from "@thesvg/react/zod";
+import Jest from "@thesvg/react/jest";
 
 const CardsInfo: CardType[] = [
   {

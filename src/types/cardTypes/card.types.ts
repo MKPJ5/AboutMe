@@ -1,8 +1,8 @@
-import { LucideIcon } from "lucide-react";
+import { ComponentType } from "react";
 
 interface CardType {
   title: string;
-  icon: LucideIcon;
+  icon: ComponentType<any>;
   description: string;
   delay: number;
 }

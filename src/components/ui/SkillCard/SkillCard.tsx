@@ -11,8 +11,6 @@ const Card = ({
   card,
   onFocusId,
 }: CardProp) => {
-  const isString = typeof Icon === "string";
-
   return (
     <motion.div
       transition={{ delay: delay }}
@@ -21,11 +19,7 @@ const Card = ({
     >
       <h3 className="title">{title}</h3>
       <div className="iconWrapper">
-        {isString ? (
-          <img src={Icon} alt={title} className="icon" />
-        ) : (
-          <Icon className="text-primary h-8 w-8 object-contain md:h-14 md:w-14" />
-        )}
+        <Icon variant="mono" className="text-primary h-8 w-8 object-contain md:h-14 md:w-14" />
       </div>
       <p className="description">{description}</p>
     </motion.div>
