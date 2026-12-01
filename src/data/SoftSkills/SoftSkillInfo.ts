@@ -50,38 +50,6 @@ const SoftSkillsInfo: SoftSkillType[] = [
     moreDetails:
       "I wake up at 3 AM every day, run, work, train, study, and create — without a coach, without a boss, without anyone pushing me. That's what I call discipline.",
   },
-  {
-    icon: HeartHandshake,
-    title: "Conscientious",
-    description: " I treat every project like it's my own.",
-    delay: 0.7,
-    moreDetails:
-      "I take every project seriously. On paper, it may look like I'm working for you — but if you watch how I grind to make things better, you'll think it's my own personal project.",
-  },
-  {
-    icon: CalendarCheck,
-    title: "Discipline",
-    description: "3 AM starts. Daily training. No excuses.",
-    delay: 0.8,
-    moreDetails:
-      "I wake up at 3 AM every day, run, work, train, study, and create — without a coach, without a boss, without anyone pushing me. That's what I call discipline.",
-  },
-  {
-    icon: HeartHandshake,
-    title: "Conscientious",
-    description: " I treat every project like it's my own.",
-    delay: 0.9,
-    moreDetails:
-      "I take every project seriously. On paper, it may look like I'm working for you — but if you watch how I grind to make things better, you'll think it's my own personal project.",
-  },
-  {
-    icon: CalendarCheck,
-    title: "Discipline",
-    description: "3 AM starts. Daily training. No excuses.",
-    delay: 1,
-    moreDetails:
-      "I wake up at 3 AM every day, run, work, train, study, and create — without a coach, without a boss, without anyone pushing me. That's what I call discipline.",
-  },
 ];
 
 export default SoftSkillsInfo;
