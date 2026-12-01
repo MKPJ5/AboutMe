@@ -16,7 +16,7 @@ interface SkillsSectionProps {
 
 const cardVariants: Variants = {
   hidden: {
-    y: -200,
+    y: -100,
     opacity: 0,
   },
   visible: (custom: { enterDelay: number }) => ({
@@ -25,7 +25,7 @@ const cardVariants: Variants = {
     transition: { type: "spring", stiffness: 120, delay: custom.enterDelay },
   }),
   exit: (custom: { exitDelay: number }) => ({
-    y: -200,
+    y: -100,
     opacity: 0,
     transition: { duration: 0.15, delay: custom.exitDelay },
   }),
